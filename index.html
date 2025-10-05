@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini E-Learning Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🔒 LOGIN PAGE -->
+  <section id="loginSection">
+    <div class="login-card">
+      <h2>Delve into VibeLearning</h2>
+      <input type="text" id="username" placeholder="Enter your name" required />
+      <button id="loginBtn">Login</button>
+      <p class="note">No password needed -local prototype 😄</p>
+    </div>
+  </section>
+
+  <!-- 🏠 HOME PAGE -->
+  <section id="homeSection" style="display: none;">
+    <header>
+      <h1>Welcome, <span id="userDisplay"></span> 👋</h1>
+      <button id="logoutBtn" class="logout">Logout</button>
+    </header>
+
+    <h2>Available Courses</h2>
+    <div id="courseList" class="course-list"></div>
+  </section>
+
+  <!-- 📘 COURSE DETAILS PAGE -->
+  <section id="courseDetails" style="display: none;">
+    <button id="homeBtn" class="back-btn">← Back</button>
+    <h2 id="courseTitle"></h2>
+    <div id="lessonList"></div>
+    <button id="completeBtn" class="complete-btn">Mark as Completed</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
